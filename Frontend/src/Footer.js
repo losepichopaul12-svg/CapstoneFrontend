@@ -31,7 +31,7 @@ function Footer(){
             Developed & Maintained by <strong>Trust Shield Technologies</strong>
           </p>
           <p className="mb-0">
-            &copy;2025 Turkana Career Hub. All Rights Reserved.
+            &copy;2025 Pastrol community Hub. All Rights Reserved.
           </p>
         </div>
 
