@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding:0 ;
+    box-sizing:border-box ;
+}
+
+.Loginform{
+    width: 30%;
+    text-align: center;
+    align-items: center;
+    background-color:white;
+    border-top: 4px blue solid;
+    border-bottom:4px blue solid ;
+    color: black;
+    display:block;
+    flex-wrap: wrap;
+    margin-left: 35%;
+    margin-top: 50px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 16px grey;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.Loginform h1{
+    font-size: 40px;
+    color:orange;
+    font-weight: bold;
+    text-transform: capitalize;
+    text-shadow: opx 4px 8px grey;
+    text-align: center;
+    padding: 20px;
+}
+
+.Loginform label{
+    display: block;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: bold;
+    padding: 8px;
+}
+
+.Loginform input{
+    width: 100%;
+    padding: 10px;
+    border: 2px black solid;
+    border-radius: 12px;
+}
+
+.loginhead{
+    font-size: 40px;
+    color:orange;
+    font-weight: bold;
+    text-transform: capitalize;
+    text-shadow: opx 4px 8px grey;
+    text-align: center;
+}
+
+.loginpara{
+    color: black;
+    font-weight: bold;
+    text-transform: capitalize;
+    font-size: 40px;
+    text-align: center;
+    padding: 10px;
+}
+
+.Login-btn{
+    width: 40%;
+    cursor: pointer;
+    background: blue;
+    padding: 10px;
+    font-size: 25px;
+    border-radius: 12px;
+    color: white;
+    font-weight: bold;
+    margin: 10px;
+    border: none;
+}
+.Loginform p{
+    font-size: 28px;
+    color: black;
+}
+
+.Loginform a{
+    color: blue;
+    font-size: 25px;
+}
+
+.Loginform a:hover{
+    text-decoration: underline blue;
+}
+
+@media (max-width:768px) {
+    .Loginform{
+        width: 100%;
+    }
+    
+}

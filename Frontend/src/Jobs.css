@@ -1,0 +1,66 @@
+
+.Jobssection{
+    display: flex;
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.Jobssection h1{
+    margin-top: 10px;
+}
+
+.Jobssection h1{
+    text-align: center;
+}
+
+.jobs-section{
+    display: flex;
+    width: 100%;
+    /* margin-left: 5px; */
+   
+}
+
+.Jobs-card{
+    width: 33.3%;
+    text-align: center;
+    padding: 10px;
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0px 4px 8px ;
+    margin: 15px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+  
+}
+
+.Jobs-card:hover{
+    transform: scale(1.1);
+}
+
+
+.jobs-btn{
+    border: none;
+    border-radius: 8px;
+    background-color: blue;
+    font-size: 18px;
+    text-transform: capitalize;
+    padding: 8px;
+    color: white;
+    font-weight: bolder;
+}
+
+.jobs-btn:hover{
+    background-color: orange;
+}
+
+
+@media (max-width:768px) {
+
+    
+}

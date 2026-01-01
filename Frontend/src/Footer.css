@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Footer{
+    width: 100%; 
+    align-items: center;
+    align-content: center;
+    padding: 15px;
+    background-color: blue;
+    margin-top: 20px;
+    border-top: 2px solid orange;
+    justify-content: center;
+    text-align: center;
+
+}
+
+ ul{
+    list-style: none;
+    display: flex;
+    
+}
+
+ ul li{
+    text-align: center;
+}
+ ul li a{
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    gap: 20px;
+    padding: 20px;
+    font-weight: bold;
+    font-size: 25px;
+    text-align: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+ul li a:hover{
+    color: darkblue;
+}
+
+
+.links{
+    margin-left: 35%;
+    display: flex;
+    align-items: center;
+    
+}
+
+@media (max-width:768px) {
+    .Footer{
+        width: 100%;
+    }
+    
+}
