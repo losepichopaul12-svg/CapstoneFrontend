@@ -5,7 +5,7 @@ import{Link} from "react-router-dom"
 
 
 function Register(){
-const Roles=["Jobseeker","Employer"];
+const Roles=["Jobseeker","Employer","Admin"];
 const[selected,setselected]=useState("");
 const[name,setname]=useState("");
 const[email,setemail]=useState("");

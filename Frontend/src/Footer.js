@@ -1,5 +1,5 @@
 import{Outlet,Link} from "react-router-dom"
-import "./Footer.css";
+// import "./Footer.css";
 
 function Footer(){
 
@@ -9,23 +9,23 @@ function Footer(){
           <footer className="bg-primary text-light py-4 mt-5">
       <div className="container">
 
-        {/* Links */}
+     
         <ul className="nav justify-content-center mb-3">
           <li className="nav-item">
-            <Link className="nav-link text-white" to="/Home">Home</Link>
+            <Link className="nav-link text-white" to="/Home">HOME</Link>
           </li>
           <li className="nav-item">
-            <Link className="nav-link text-white" to="/Jobs">Jobs</Link>
+            <Link className="nav-link text-white" to="/Jobs">JOBS</Link>
           </li>
           <li className="nav-item">
-            <Link className="nav-link text-white" to="/Login">Login</Link>
+            <Link className="nav-link text-white" to="/Login">LOGIN</Link>
           </li>
           <li className="nav-item">
-            <Link className="nav-link text-white" to="/Register">Register</Link>
+            <Link className="nav-link text-white" to="/Register">REGISTER</Link>
           </li>
         </ul>
 
-        {/* Footer text */}
+      
         <div className="text-center small">
           <p className="mb-1">
             Developed & Maintained by <strong>Trust Shield Technologies</strong>
@@ -34,7 +34,6 @@ function Footer(){
             &copy;2025 Pastrol community Hub. All Rights Reserved.
           </p>
         </div>
-
       </div>
     </footer>
 <Outlet/>

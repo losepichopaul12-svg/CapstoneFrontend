@@ -21,21 +21,9 @@ const jobs2 = [
   { title: "HR Assistant", organization: "Red Cross", location: "Eldoret" },
 ];
 const jobs3 = [
-  {
-    title: "Project Officer",
-    organization: "World Vision",
-    location: "Marsabit"
-  },
-  {
-    title: "Data Analyst",
-    organization: "Amref Health Africa",
-    location: "Nairobi"
-  },
-  {
-    title: "Logistics Assistant",
-    organization: "International Rescue Committee",
-    location: "Kakuma"
-  }
+  {title: "Project Officer", organization: "World Vision",location: "Marsabit"},
+  {title: "Data Analyst",organization: "Amref Health Africa", location: "Nairobi"},
+  { title: "Logistics Assistant",organization: "International Rescue Committee",location: "Kakuma" }
 ];
 
 
@@ -52,17 +40,11 @@ const jobs3 = [
         <div className="card h-100 shadow-sm">
           
           <div className="card-body">
-            <h5 className="card-title">{job.title}</h5>
-            <p className="card-text">{job.organization}</p>
-            <p className="text-muted">{job.location}</p>
+            <h5 >{job.title}</h5>
+            <p >{job.organization}</p>
+            <p >{job.location}</p>
+            <button className="btn btn-primary w-100"> Apply Now</button>
           </div>
-
-          <div className="card-footer bg-transparent border-0">
-            <button className="btn btn-primary w-100">
-              Apply Now
-            </button>
-          </div>
-
         </div>
       </div>
     ))}
@@ -77,10 +59,8 @@ const jobs3 = [
           <div className="card-body">
             <h5>{job1.title}</h5>
             <p>{job1.organization}</p>
-            <p className="text-muted">{job1.location}</p>
-          </div>
-          <div className="card-footer bg-transparent border-0">
-            <button className="btn btn-primary w-100">Apply Now</button>
+            <p >{job1.location}</p>
+             <button className="btn btn-primary w-100">Apply Now</button>
           </div>
         </div>
       </div>
@@ -94,9 +74,7 @@ const jobs3 = [
           <div className="card-body">
             <h5>{job2.title}</h5>
             <p>{job2.organization}</p>
-            <p className="text-muted">{job2.location}</p>
-          </div>
-          <div className="card-footer bg-transparent border-0">
+            <p >{job2.location}</p>
             <button className="btn btn-primary w-100">Apply Now</button>
           </div>
         </div>
@@ -111,9 +89,7 @@ const jobs3 = [
           <div className="card-body">
             <h5>{job3.title}</h5>
             <p>{job3.organization}</p>
-            <p className="text-muted">{job3.location}</p>
-          </div>
-          <div className="card-footer bg-transparent border-0">
+            <p >{job3.location}</p>
             <button className="btn btn-primary w-100">Apply Now</button>
           </div>
         </div>

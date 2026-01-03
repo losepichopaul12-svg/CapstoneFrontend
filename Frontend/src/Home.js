@@ -28,9 +28,9 @@ const jobs=[
     <div className="col-12 col-md-10 col-lg-8">
       
       <div className="card bg-primary text-white shadow-lg p-4 text-center">
-         <h1 className="mb-3 fs-2 fs-md-1"> Welcome to Pastoral Community Hub </h1>
-<h4 className="journey-text mb-3 fs-5 fs-md-4"> Start Your Journey Today </h4>
-<p className="mt-3 px-2 px-md-4"> Discover jobs, opportunities, and growth within the pastoral community.</p>
+         <h1 > Welcome to Pastoral Community Hub </h1>
+<h4 > Start Your Journey Today </h4>
+<p > Discover jobs, opportunities, and growth within the pastoral community.</p>
 
  {/* Buttons */}
 <div className="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-4">
@@ -51,8 +51,8 @@ const jobs=[
         <div className="card h-100 shadow-sm">
           
           <div className="card-body">
-            <h5 className="card-title">{step.guide}</h5>
-            <p className="card-text">{step.para}</p>
+            <h5>{step.guide}</h5>
+            <p>{step.para}</p>
           </div>
           </div>
           </div>
@@ -72,17 +72,11 @@ const jobs=[
         <div className="card h-100 shadow-sm">
           
           <div className="card-body">
-            <h5 className="card-title">{job.title}</h5>
-            <p className="card-text">{job.organization}</p>
-            <p className="text-muted">{job.location}</p>
+            <h5>{job.title}</h5>
+            <p>{job.organization}</p>
+            <p>{job.location}</p>
+            <button className="btn btn-primary w-100">Apply Now</button>
           </div>
-
-          <div className="card-footer bg-transparent border-0">
-            <button className="btn btn-primary w-100">
-              Apply Now
-            </button>
-          </div>
-
         </div>
       </div>
     ))}
@@ -94,10 +88,10 @@ const jobs=[
 <div className="row justify-content-center">
  <div className="col-12 col-md-10 col-lg-8">
  <div className="card  text-black shadow-lg p-4 text-center" >
- <h1 className="mb-3 fs-2 fs-md-1"> Why Choose Us</h1>
- <p className="mt-3 px-2 px-md-4">Our platform works well even for first-time users. </p>
- <h1 className="mb-3 fs-2 fs-md-1">Our Mission</h1>
- <p className="mt-3 px-2 px-md-4">To Link Youth with Trusted connected NGOs,Companies and country-wide opportunities.</p>
+ <h1> Why Choose Us</h1>
+ <p>Our platform works well even for first-time users. </p>
+ <h1>Our Mission</h1>
+ <p>To Link Youth with Trusted connected NGOs,Companies and country-wide opportunities.</p>
 
 </div>
 </div>
